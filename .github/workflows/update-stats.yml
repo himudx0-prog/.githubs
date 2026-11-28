@@ -5,6 +5,8 @@ on:
     - cron: '17 6 * * *' # daily
   workflow_dispatch:
   push:
+    branches:
+      - main
     paths:
       - 'stats-cards/**'
       - '.github/workflows/update-stats.yml'

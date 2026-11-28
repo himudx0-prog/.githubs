@@ -23,6 +23,7 @@ Find the best models & prices for your prompts — through a single, OpenAI-comp
 [![Docs](https://img.shields.io/badge/Docs-openrouter.ai%2Fdocs-1e293b?style=for-the-badge)](https://openrouter.ai/docs)
 [![Twitter](https://img.shields.io/badge/@openrouter-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/openrouter)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/openrouter)
+[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://app.codspeed.io/himudx0-prog/.githubs?utm_source=badge)
 
 </div>
 
